@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7e8ec">
+    <title>Calendario Adviento ML ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css?v=6">
+    <script src="cartas.js?v=6" defer></script>
+    <script src="script.js?v=6" defer></script>
+</head>
+<body>
+    <div class="wrap">
+        <header class="hero">
+            <div class="eyebrow">Diciembre 2026 · una pequeña sorpresa</div>
+            <h1>Un diciembre...</h1>
+            <p class="subtitle">24 pequeños detalles para ti ♡</p>
+            <p class="intro">
+                Hay cosas bonitas que se disfrutan poquito a poquito.<br>
+                Preparé una para cada día, solo para sacarte una sonrisa.
+            </p>
+            <div class="hero-art">
+                <span>♡</span>
+                <span>Un detalle cada dia</span>
+                <span>✧</span>
+            </div>
+        </header>
+
+        <div class="toolbar">
+            <div>
+                <p class="section-title">Tu calendario</p>
+                <div class="small">Abre una ventanita cada día ✿</div>
+            </div>
+            <button class="plain-btn" id="editToggle" type="button">
+                ✎ Personalizar calendario
+            </button>
+        </div>
+
+        <main class="grid" id="calendar" aria-label="Calendario de adviento"></main>
+
+        <div class="note">«Que diciembre te trate bonito, mi niña» ♡</div>
+        <div class="footer">Hecho con cariño, para ti. ✧</div>
+    </div>
+
+    <div class="overlay" id="overlay" aria-hidden="true">
+        <section
+            class="modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+        >
+            <button class="close" id="close" type="button" aria-label="Cerrar">×</button>
+            <div class="modal-kicker" id="modalKicker">DÍA 01 · UN DETALLE</div>
+            <h2 id="modalTitle">Para ti ♡</h2>
+            <div class="modal-copy" id="modalCopy"></div>
+            <img class="photo" id="modalPhoto" alt="Fotografía del recuerdo">
+            <div class="song" id="modalSong"></div>
+            <div class="final-message" id="finalMessage"></div>
+
+            <div class="editor" id="editor">
+                <h3>Editar este día</h3>
+
+                <div class="row">
+                    <div>
+                        <label for="editType">Tipo de detalle</label>
+                        <select id="editType">
+                            <option>Cartita</option>
+                            <option>Fotografía</option>
+                            <option>Recuerdo</option>
+                            <option>Canción</option>
+                            <option>Sorpresa</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="editTitle">Título / apodo</label>
+                        <input id="editTitle" placeholder="Para mi niña ♡">
+                    </div>
+                </div>
+
+                <label for="editText">Mensaje</label>
+                <textarea id="editText" placeholder="Escribe aquí tu mensaje..."></textarea>
+
+                <label for="editPhoto">Añadir una fotografía</label>
+                <input id="editPhoto" type="file" accept="image/*">
+                <p class="tiny">
+                    La fotografía que subas aquí se guarda en este navegador.
+                    Para incluirla en la página publicada, coloca el archivo en
+                    assets/fotos/ y escribe su ruta en cartas.js.
+                </p>
+
+                <label for="editSong">Enlace o ruta de canción</label>
+                <input
+                    id="editSong"
+                    type="text"
+                    placeholder="assets/audios/dia-01.mp3 o https://open.spotify.com/..."
+                >
+                <p class="tiny">
+                    Para usar un MP3, colócalo en assets/audios/ y escribe su ruta.
+                    También puedes pegar un enlace HTTPS de Spotify o YouTube.
+                </p>
+
+                <label for="editSongName">Nombre de la canción / dedicatoria</label>
+                <input id="editSongName" placeholder="Esta me recordó a ti...">
+
+                <button class="save" id="saveDay" type="button">Guardar este día</button>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

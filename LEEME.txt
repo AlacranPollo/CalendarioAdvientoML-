@@ -1,0 +1,21 @@
+UN DICIEMBRE, 24 PEQUEÑOS DETALLES PARA TI
+
+VERSIÓN PREPARADA PARA PUBLICAR EN UN DOMINIO
+Se corrigieron rutas de fotografías, referencias de canciones y campos de datos.
+Se conservan los textos, el diseño y la estructura general del proyecto.
+
+PUBLICACIÓN
+Sube TODO el contenido que está dentro de la carpeta CalendarioAdvientoML
+a la carpeta raíz de tu hosting (normalmente public_html, www o htdocs).
+index.html debe quedar directamente dentro de esa carpeta raíz.
+No cambies los nombres ni separes las carpetas assets, fotos o audios.
+
+CALENDARIO
+La versión publicada usa el calendario por fecha de diciembre de 2026:
+cada día se habilita en su fecha correspondiente. El botón de edición está
+oculto para que la persona que lo reciba no pueda modificar el contenido.
+
+NOTAS DE AUDIO
+Los audios están dentro de assets/audios/ y se enlazan desde cartas.js.
+La reproducción depende de que el navegador admita el códec de audio del MP4.
+Si alguno no se reproduce, conviene convertirlo a MP3 y actualizar su ruta.
